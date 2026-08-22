@@ -145,9 +145,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 0,
-			"y": 0,
-			"z": 1,
+			"x": 333.76626646724753,
+			"y": -14.302554520337173,
+			"z": 0.6443706189191404,
 			"meta": {},
 			"id": "camera:page:Oct3-RQSxs_MfYjzoqSWb",
 			"typeName": "camera"
@@ -177,9 +177,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 0,
-			"y": 0,
-			"z": 1,
+			"x": 2488.7797954095395,
+			"y": 1996.6747774991775,
+			"z": 0.11468613495818865,
 			"meta": {},
 			"id": "camera:page:UH_povZG1CiGRpk4KjQe8",
 			"typeName": "camera"
@@ -1140,9 +1140,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 0,
-			"y": 0,
-			"z": 1,
+			"x": 329.6843638130091,
+			"y": 38.38844505968774,
+			"z": 0.43709550026801286,
 			"meta": {},
 			"id": "camera:page:yO1WOJZuSXk0_oIH75ilf",
 			"typeName": "camera"
@@ -1880,7 +1880,9 @@
 		{
 			"editingShapeId": null,
 			"croppingShapeId": null,
-			"selectedShapeIds": [],
+			"selectedShapeIds": [
+				"shape:zkN0u4KGniUbrxWyT0mzT"
+			],
 			"hoveredShapeId": null,
 			"erasingShapeIds": [],
 			"hintingShapeIds": [],
@@ -3738,9 +3740,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 0,
-			"y": 0,
-			"z": 1,
+			"x": -669.2848405930004,
+			"y": 70.63904350781092,
+			"z": 0.7110841358291649,
 			"meta": {},
 			"id": "camera:page:yA4qWZzMVu2t6DSLF-UoF",
 			"typeName": "camera"
@@ -5885,9 +5887,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 0,
-			"y": 0,
-			"z": 1,
+			"x": 401.96350904051656,
+			"y": -1598.4307207799238,
+			"z": 0.405594881906717,
 			"meta": {},
 			"id": "camera:page:IGEBVpiii3yvoO73GndIL",
 			"typeName": "camera"
@@ -6171,9 +6173,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 0,
-			"y": 0,
-			"z": 1,
+			"x": 134.08897081516915,
+			"y": -961.4207546898491,
+			"z": 1.9455674865849282,
 			"meta": {},
 			"id": "camera:page:5yQ7VkMrs-NZktNXprOmG",
 			"typeName": "camera"
@@ -8523,9 +8525,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 0,
-			"y": 0,
-			"z": 1,
+			"x": -172.92232349313176,
+			"y": 806.0206583947977,
+			"z": 0.6914296127222638,
 			"meta": {},
 			"id": "camera:page:zB4hWgmDikDI6ZGyBbaHv",
 			"typeName": "camera"
@@ -8717,7 +8719,7 @@
 			"brush": null,
 			"scribbles": [],
 			"cursor": {
-				"type": "cross",
+				"type": "default",
 				"rotation": 0
 			},
 			"isFocusMode": false,
@@ -8727,7 +8729,7 @@
 			"screenBounds": {
 				"x": 0,
 				"y": 0,
-				"w": 741.6666259765625,
+				"w": 791.111083984375,
 				"h": 506.6666259765625
 			},
 			"insets": [
@@ -8744,8 +8746,8 @@
 			"highlightedUserIds": [],
 			"isFocused": true,
 			"devicePixelRatio": 1.8000000715255737,
-			"isCoarsePointer": false,
-			"isHoveringCanvas": true,
+			"isCoarsePointer": true,
+			"isHoveringCanvas": null,
 			"openMenus": [],
 			"isChangingStyle": false,
 			"isReadonly": false,
@@ -8753,7 +8755,7 @@
 			"duplicateProps": null,
 			"cameraState": "idle",
 			"id": "instance:instance",
-			"currentPageId": "page:page",
+			"currentPageId": "page:UH_povZG1CiGRpk4KjQe8",
 			"typeName": "instance"
 		},
 		{

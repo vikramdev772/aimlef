@@ -8,12 +8,12 @@ import org.springframework.stereotype.Service;
 import jar.model.Student;
 
 @Service
-public class Users {
+public class Usersservices {
 
     @Autowired
     jar.repo.StudentRepo db;
 
-    List<Student> all() {
+    public List<Student> all() {
         return db.findAll();
     }
 }

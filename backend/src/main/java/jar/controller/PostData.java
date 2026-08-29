@@ -6,24 +6,16 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
 
 import jar.model.Student;
-import jar.repo.StudentRepo;
+import jar.service.StudentService;
 
 @RestController
 public class PostData {
 
     @Autowired
-    StudentRepo db;
+    StudentService service;
 
     @PostMapping("/api/post")
     String p(@RequestBody Student s) {
-
-        Student data = new Student();
-        data.setName(s.getName());
-        data.setEmail(s.getEmail());
-        data.setIp(s.getIp());
-        db.save(data);
-
-        return "user added sucessfull ... ✅  :  " + s.getName();
-
+        return service.addStudent(s);
     }
 }
